@@ -1,0 +1,13 @@
+{
+ "title": "Pixel Horde",
+ "type": "npc",
+ "tags": [
+  "fun",
+  "cartoon"
+ ],
+ "ignore": [
+  "*.psd",
+  "*.json.bak",
+  "*.md"
+ ]
+}
